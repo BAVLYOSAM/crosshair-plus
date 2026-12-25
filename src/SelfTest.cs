@@ -111,14 +111,20 @@ static class SelfTest
             Lang.Arabic = true; Ok("Arabic comes back as it was", L("نقطة 3") == "نقطة 3" && Lf($"سلاح {2}") == "سلاح 2"); Lang.Arabic = false;
             Ok("the old name is gone from every text", !Lang.English.Any(e => e.Key.Contains("نيشان") || e.Value.Contains("Nishan")));
             Config Saved(string look, int strength) => Store.Upgrade($"{{\"LookName\":\"{look}\",\"Colors\":{{\"Saturation\":300,\"Hue\":-6,\"Strength\":{strength}}},\"Setups\":[{{\"Name\":\"a\",\"LookName\":\"{look}\",\"Colors\":{{\"Saturation\":300,\"Strength\":100}}}}]}}")!;
+            double Kept(int set, string look, int strength) => Store.Upgrade($"{{\"LookSet\":{set},\"LookName\":\"{look}\",\"Colors\":{{\"Saturation\":240,\"Strength\":{strength}}}}}")!.Colors.Strength;
             var frost = Looks.All.First(l => l.Name == "Frost").Colors; bool Same(ColorSettings a, double strength) => a.Saturation == frost.Saturation && a.Hue == frost.Hue && a.Strength == strength;
-            Ok("a saved look gets its new numbers once, and a chosen strength stays", Same(Saved("Frost", 100).Colors, 50) && Same(Saved("Frost", 100).Setups[0].Colors, 50) && Same(Saved("Frost", 70).Colors, 70) && Saved("مخصص", 100).Colors is { Saturation: 300, Strength: 100 }
-                && Store.Upgrade("{\"LookSet\":2,\"LookName\":\"Frost\",\"Colors\":{\"Saturation\":240,\"Strength\":100}}")!.Colors.Strength == 100 && System.Text.Json.JsonSerializer.Serialize(new Config()).Contains("\"LookSet\":2"));
+            Ok("a saved look gets its new numbers once, and a chosen strength stays", Same(Saved("Frost", 100).Colors, 75) && Same(Saved("Frost", 100).Setups[0].Colors, 75) && Same(Saved("Frost", 70).Colors, 70) && Saved("مخصص", 100).Colors is { Saturation: 300, Strength: 100 }
+                && Kept(2, "Frost", 100) == 100 && System.Text.Json.JsonSerializer.Serialize(new Config()).Contains("\"LookSet\":3"));
+            Ok("a look saved at the old half strength moves up once", Kept(2, "Frost", 50) == 75 && Kept(2, "Frost", 40) == 40 && Kept(2, "Cold steel", 50) == 50 && Kept(3, "Frost", 50) == 50);
             Ok("settings from before the languages open in English", Store.Upgrade("{}") is { Arabic: false });
 
             // pictures
             var shot = Path.Combine(Path.GetTempPath(), "nishan-shot.jpg"); using (var f = File.Create(shot)) typeof(Scenes).Assembly.GetManifestResourceStream("police.jpg")!.CopyTo(f);
             Ok("all scenes are inside, and none is empty", Scenes.Drawn.Length == 5 && Scenes.Drawn.All(n => { var b = Scenes.Thumb(n, 60, 32); var px = new byte[60 * 32 * 4]; b.CopyPixels(px, 240, 0); return Scenes.Get(n).PixelWidth == Scenes.W && px.Where((_, i) => i % 4 < 3).Average(v => v) > 20; }));
+            double Seen(string pic, ColorSettings c) { var a = Scenes.Thumb(pic, 180, 66); var b = ColorMath.Apply(a, c); int s = a.PixelWidth * 4; var x = new byte[s * a.PixelHeight]; var y = new byte[x.Length]; a.CopyPixels(x, s, 0); b.CopyPixels(y, s, 0); double d = 0; for (int i = 0; i < x.Length; i++) d += Math.Abs(x[i] - y[i]); return d / (x.Length * .75); }
+            var faint = Looks.All.Where(l => l.Colors.Strength == 75).SelectMany(l => Scenes.Drawn.Select(p => (Look: l.Name, Picture: p, By: Seen(p, l.Colors)))).OrderBy(f => f.By).ToList();
+            var first = faint.Where(f => f.Picture == Scenes.Drawn[0]).ToList();
+            Ok($"before and after are easy to tell apart on the first picture   [weakest {first[0].Look} {first[0].By:0.0}; anywhere {faint[0].Look}, {faint[0].By:0.0}]", first[0].By > 15);
             double Detail(int level) { var b = Blocks.Wall(level); int s = b.PixelWidth * 4; var px = new byte[s * b.PixelHeight]; b.CopyPixels(px, s, 0); double d = 0; for (int i = 4; i < px.Length; i += 4) d += Math.Abs(px[i] - px[i - 4]); return d; }
             Ok("the Potato wall loses detail at every level", Detail(0) > Detail(1) && Detail(1) > Detail(2) && Detail(2) > Detail(3) * 2);
             var added = Scenes.Add(shot); bool there = added != null && Scenes.Names.Contains(added) && Scenes.Get(added).PixelHeight == Scenes.H; if (added != null) Scenes.Remove(added);

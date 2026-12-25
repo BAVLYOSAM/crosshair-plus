@@ -9,8 +9,8 @@ public static class Scenes
 {
     public const int W = 1350, H = 495;
     static readonly Dictionary<string, BitmapSource> cache = [];
-    public static readonly string[] Drawn = ["الشرطة", "البيت", "الكازينو", "المخبأ", "شارع"];
-    static readonly string[] Files = ["police", "house", "casino", "hideout", "street"];
+    public static readonly string[] Drawn = ["البيت", "الكازينو", "شارع", "المخبأ", "الشرطة"];
+    static readonly string[] Files = ["house", "casino", "street", "hideout", "police"];
     static string Folder => Path.Combine(Store.Dir, "scenes");
     public static IEnumerable<string> Names => Drawn.Concat(Directory.Exists(Folder) ? Directory.GetFiles(Folder).Select(f => Path.GetFileName(f)!) : []);
 

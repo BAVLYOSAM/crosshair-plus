@@ -22,7 +22,7 @@ public partial class MainWindow
             RowOf(Btn("شغّل", () => { Remember(); C.Current = s.Shape.Clone(); C.Colors = s.Colors.Clone(); C.ColorsOn = s.ColorsOn; C.LookName = s.LookName; E.Touch(); Again(); }, true), Btn("امسح", () => { if (Sure(Lf($"تمسح «{s.Name}»؟"))) { C.Setups.RemoveAt(i); E.Touch(); Again(); } }).M(6))), 12).M(0, 0, 8, 8)),
             C.Setups.Count < 9 ? Btn("احفظ الوضع الحالي", () => { if (Ask(this, "اسم الوضع", C.Game ?? L("وضعي")) is { } n) { C.Setups.Add(new() { Name = n, Shape = C.Current.Clone(), Colors = C.Colors.Clone(), ColorsOn = C.ColorsOn, LookName = C.LookName }); E.Touch(); Again(); } }, false, "\uE74E") : null]);
 
-        return ("الرئيسية", "أي حاجة تدوس عليها بتظهر على شاشتك على طول.", Col(hero, bar,
+        return ("الرئيسية", "أي حاجة تدوس عليها بتظهر على شاشتك على طول.", Col(hero, bar, new Border { Padding = new(14, 0, 14, 5), Child = Strength() }.Res(Border.BackgroundProperty, "Panel"),
             Line("اللعبة", GamePicker(), "الألوان والزووم بيشتغلوا لما اللعبة دي تفتح.").M(0, 14, 0, 0),
             Head("كروس هير سريع", "كل الكروس هيرات", () => Go("cross")), quick, Head("ألوان سريعة", "كل المودات", () => Go("colors")), new Fit(150, [.. fav.Take(5).Select(f => (UIElement)LookTile(f, E.FindLook(f)!, true))]), Head("أوضاع كاملة"), setups));
     }
@@ -41,6 +41,13 @@ public partial class MainWindow
         UIElement tab = Tab switch { 1 => AdvancedColors(), 2 => CurvesTab(), 3 => ColorKeys(), _ => LooksTab() };
         return ("الألوان", "بتتغير على الشاشة كلها وقت اللعب، وبترجع لأصلها أول ما تخرج من اللعبة.",
             tab);
+    }
+
+    /// How strong the look is. It follows the look that is picked, and rests when there is nothing to make stronger.
+    FrameworkElement Strength()
+    {
+        var e = Slide("قوة المود", 0, 100, 100, () => C.Colors.Strength, v => { C.Colors.Strength = v; Commit(); }, "%"); var s = ((StackPanel)e).Children.OfType<Slider>().First();
+        live.Add(() => { s.Value = C.Colors.Strength; e.IsEnabled = C.ColorsOn && C.LookName != "Natural"; e.Opacity = e.IsEnabled ? 1 : .4; }); return e;
     }
 
     /// A slider moved: the look is the person's own from now on.
@@ -64,7 +71,7 @@ public partial class MainWindow
         var del = Btn("امسح المود", () => { if (Sure(Lf($"تمسح «{C.LookName}»؟"))) { C.MyLooks.RemoveAll(l => l.Name == C.LookName); C.Favourites.Remove(C.LookName); C.LookName = "مخصص"; E.Touch(); Again(); } }); live.Add(() => del.Visibility = C.MyLooks.Any(l => l.Name == C.LookName) ? Visibility.Visible : Visibility.Collapsed);
         var name = Live(T("", 18, bold: true), t => t.Text = L(C.LookName));
         var search = Box(lookSearch, s => { lookSearch = s.Trim(); draw(); }, "دوّر على مود"); search.Width = 200;
-        return Col(Card(Cols(24, (0, Col(T("المود الحالي", 12, "Muted"), name)), (1, Slide("قوة المود", 0, 100, 100, () => C.Colors.Strength, v => { C.Colors.Strength = v; Commit(); }, "%")),
+        return Col(Card(Cols(24, (0, Col(T("المود الحالي", 12, "Muted"), name)), (1, Strength()),
                 (0, RowOf(fav, Btn("احفظه عندي", SaveLook).M(6), del.M(6))))),
             new DockPanel { Margin = new(0, 12, 0, 0), LastChildFill = false, Children = { RowOf(T("بحث", 13, "Muted").M(0, 0, 8), search) } }, list);
     }

@@ -12,21 +12,21 @@ public static class Looks
     public const string Main = "الأساسية", More = "إضافية", See = "كشف الخصم", Film = "سينما", Easy = "راحة العين";
 
     // Main and More: same names as the original app, the numbers are ours. They were tuned on real ROB RUN pictures so that white stays white and detail survives.
-    // The vivid ones start at half strength; 100% is the loud version.
+    // The vivid ones start at 75%: at half strength people saw no difference between before and after. 100% is the loud version.
     public static readonly Look[] All =
     [
         new("Natural", Main, new()),
-        new("Ultra", Main, S(260, 60, 116, 0, 0, 0, 0, 104, 14, 8, 0, start: 50)),
-        new("Blaze", Main, S(240, 50, 110, -2, 30, 0, 0, 104, 10, 6, 0, start: 50)),
-        new("Frost", Main, S(240, 50, 112, 0, -32, -4, 0, 106, 14, 8, 0, start: 50)),
-        new("Sunset", Main, S(240, 50, 108, -4, 22, 20, -6, 104, 10, 4, 0, start: 50)),
-        new("Miami", Main, S(240, 60, 108, 0, -14, 36, -4, 104, 12, 6, 0, start: 50)),
-        new("Neon", Main, S(280, 80, 118, -3, -22, 14, 8, 98, 10, 8, 0, start: 50)),
-        new("Toxic", Main, S(250, 50, 110, 0, -4, -52, -8, 108, 12, 6, 0, start: 50)),
-        new("Enemy pop", Main, S(250, 100, 124, 0, 6, 4, 0, 108, 34, 2, 0, start: 50)),
-        new("Teal & orange", Main, S(270, 40, 110, -4, -10, -14, -14, 104, 8, 10, 0, start: 50)),
-        new("Night hunter", Main, S(200, 40, 104, 4, -8, -42, 0, 134, 50, 4, 0, start: 50)),
-        new("Blackout", Main, S(250, 50, 126, -8, -6, 0, 0, 86, 0, 14, -4, start: 50)),
+        new("Ultra", Main, S(260, 60, 116, 0, 0, 0, 0, 104, 14, 8, 0, start: 75)),
+        new("Blaze", Main, S(240, 50, 110, -2, 30, 0, 0, 104, 10, 6, 0, start: 75)),
+        new("Frost", Main, S(240, 50, 112, 0, -32, -4, 0, 106, 14, 8, 0, start: 75)),
+        new("Sunset", Main, S(240, 50, 108, -4, 22, 20, -6, 104, 10, 4, 0, start: 75)),
+        new("Miami", Main, S(240, 60, 108, 0, -14, 36, -4, 104, 12, 6, 0, start: 75)),
+        new("Neon", Main, S(280, 80, 118, -3, -22, 14, 8, 98, 10, 8, 0, start: 75)),
+        new("Toxic", Main, S(250, 50, 110, 0, -4, -52, -8, 108, 12, 6, 0, start: 75)),
+        new("Enemy pop", Main, S(250, 100, 124, 0, 6, 4, 0, 108, 34, 2, 0, start: 75)),
+        new("Teal & orange", Main, S(270, 40, 110, -4, -10, -14, -14, 104, 8, 10, 0, start: 75)),
+        new("Night hunter", Main, S(200, 40, 104, 4, -8, -42, 0, 134, 50, 4, 0, start: 75)),
+        new("Blackout", Main, S(250, 50, 126, -8, -6, 0, 0, 86, 0, 14, -4, start: 75)),
         new("Daylight", Main, S(150, 20, 106, 4, -4, 0, 0, 116, 10, 0, 0)),
         new("Midnight", Main, S(140, 20, 102, -10, -40, 6, 0, 92, 6, 0, -1)),
 
@@ -34,10 +34,10 @@ public static class Looks
         new("Cold steel", More, S(120, 0, 112, 0, -30, 0, 0, 100, 6, 0, 0)),
         new("Golden hour", More, S(150, 10, 104, 0, 30, 4, 0, 108, 8, 0, 0)),
         new("Cherry blossom", More, S(150, 20, 104, 2, 2, 28, 0, 108, 8, 2, 0)),
-        new("City lights", More, S(250, 60, 114, -3, -20, 16, -6, 104, 12, 8, 0, start: 50)),
-        new("Beach day", More, S(240, 50, 106, 4, -8, -12, 0, 122, 12, 4, 0, start: 50)),
+        new("City lights", More, S(250, 60, 114, -3, -20, 16, -6, 104, 12, 8, 0, start: 75)),
+        new("Beach day", More, S(240, 50, 106, 4, -8, -12, 0, 122, 12, 4, 0, start: 75)),
         new("Crisp", More, S(135, 5, 122, 0, 0, 0, 0, 100, 6, 4, 0)),
-        new("Deep ocean", More, S(230, 40, 108, -4, -44, -18, 0, 104, 10, 2, 0, start: 50)),
+        new("Deep ocean", More, S(230, 40, 108, -4, -44, -18, 0, 104, 10, 2, 0, start: 75)),
 
         new("كاشف الضل", See, S(130, 10, 100, 0, 0, 0, 0, 135, 55, 0, 4)),
         new("صياد الليل", See, S(110, 0, 96, 4, -6, -6, 0, 160, 70, -20, 6)),

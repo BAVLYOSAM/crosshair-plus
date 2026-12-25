@@ -153,7 +153,7 @@ public class Config
     public bool ColorsOn { get; set; }
     public ColorSettings Colors { get; set; } = new();
     public string LookName { get; set; } = "Natural";
-    public int LookSet { get; set; } = 2;        // which edition of the ready looks the saved numbers come from
+    public int LookSet { get; set; } = 3;        // which edition of the ready looks the saved numbers come from
     public List<NamedColors> MyLooks { get; set; } = [];
     public List<string> Favourites { get; set; } = [];
     public Dictionary<string, NamedColors> PerGame { get; set; } = [];
@@ -251,11 +251,12 @@ public static class Store
             j["Zoom"] = z;
         }
         var c = j.Deserialize<Config>();
-        if (c != null && (j["LookSet"]?.GetValue<int>() ?? 1) < 2)      // some looks got new numbers on 25 December: a saved one takes them once, and keeps a strength the person chose
+        int set = j["LookSet"]?.GetValue<int>() ?? 1;
+        if (c != null && set < 3)      // some looks got new numbers (2) and a new starting strength (3): a saved one takes them once, and keeps a strength the person chose
         {
-            static ColorSettings Fresh(string name, ColorSettings s) { if (s == null || Looks.All.FirstOrDefault(l => l.Name == name)?.Colors.Clone() is not { } now) return s!; if (s.Strength != 100) now.Strength = s.Strength; return now; }
+            ColorSettings Fresh(string name, ColorSettings s) { if (s == null || Looks.All.FirstOrDefault(l => l.Name == name)?.Colors.Clone() is not { } now) return s!; if (set == 2) { if (s.Strength == 50 && now.Strength == 75) s.Strength = 75; return s; } if (s.Strength != 100) now.Strength = s.Strength; return now; }
             c.Colors = Fresh(c.LookName, c.Colors); foreach (var s in c.Setups ?? []) if (s != null) s.Colors = Fresh(s.LookName, s.Colors); foreach (var p in c.PerGame?.Values.ToList() ?? []) if (p != null) p.Colors = Fresh(p.Name, p.Colors);
-            c.LookSet = 2;
+            c.LookSet = 3;
         }
         return c;
     }

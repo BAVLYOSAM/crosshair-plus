@@ -28,4 +28,8 @@ jobs:
 
           If Windows shows \"Windows protected your PC\", press **More info**, then **Run anyway**: the app is not signed.
 
-          نزّل **Crosshair-Plus.exe** وافتحه على طول، من غير تسطيب. لو ويندوز حذّرك دوس **More info** وبعدها **Run anyway**."
+          <div dir='rtl'>
+
+          نزّل **Crosshair-Plus.exe** وافتحه على طول، من غير تسطيب. لو ويندوز حذّرك دوس **More info** وبعدها **Run anyway**.
+
+          </div>"
