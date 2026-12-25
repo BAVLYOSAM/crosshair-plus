@@ -52,7 +52,7 @@ The example pictures inside the app are game screenshots and belong to their own
 **[⬇ نزّل البرنامج من هنا](https://github.com/BAVLYOSAM/crosshair-plus/releases/latest/download/Crosshair-Plus.exe)**
 
 1. نزّل الملف وافتحه على طول، من غير تسطيب.
-2. لو ويندوز قالك "Windows protected your PC" دوس **More info** وبعدها **Run anyway**. ده لأن البرنامج مش متوقّع بشهادة مدفوعة.
+2. لو ويندوز قالك "Windows protected your PC" دوس **More info** وبعدها **Run anyway**. ده لأن البرنامج مش موقّع بشهادة مدفوعة.
 3. خلّي اللعبة **Borderless** أو **Windowed Fullscreen**، لأن الكروس هير مش بيبان في Exclusive Fullscreen.
 
 عشان تخلّيه عربي دوس **العربية** تحت على الشمال. زرار `F2` بيفتح البرنامج فوق اللعبة، و`Ctrl+Alt+C` بيظهر الكروس هير ويخفيه.
