@@ -224,6 +224,7 @@ public class BeforeAfter : Grid
     public BeforeAfter(double height)
     {
         Height = height; FlowDirection = FlowDirection.LeftToRight; ClipToBounds = true; Cursor = Cursors.SizeWE; Background = Brushes.Black;
+        RenderOptions.SetBitmapScalingMode(img, BitmapScalingMode.HighQuality);      // the quick way leaves steps on every edge
         Children.Add(img); Children.Add(bar); Children.Add(grip); Children.Add(cross);
         Children.Add(Label("قبل", HorizontalAlignment.Left)); Children.Add(Label("بعد", HorizontalAlignment.Right));
         MouseLeftButtonDown += (_, e) => { CaptureMouse(); Move(e); }; MouseMove += (_, e) => { if (IsMouseCaptured) Move(e); }; MouseLeftButtonUp += (_, _) => ReleaseMouseCapture();
