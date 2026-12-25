@@ -1,0 +1,1002 @@
+ أي نقطة لفوق عشان تنوّر المنطقة دي، ولتحت عشان تغمّقها.	Dark is on the left, bright is on the right. Drag a point up to brighten that area, or down to darken it.
+تشتغل فين	Where they work
+شغّلها على سطح المكتب كمان	Use them on the desktop too
+بتنطبق على الألوان والزووم وDark Boost. كويسة للتجربة.	Applies to colours, zoom and Dark Boost. Handy for trying things out.
+ألوان لكل لعبة	Colours per game
+اختار لعبة من فوق عشان تثبت لها ألوان لوحدها.	Choose a game above to give it its own colours.
+الألوان الحالية ({0}) تتثبت على {1}، وتشتغل لوحدها لما تفتحها.	Keep the current colours ({0}) for {1}. They turn on by themselves when you open it.
+ثبّتها على 	Save for 
+التاني	Second
+مكتبة جاهزة، أو اعمل واحد بإيدك.	A ready library, or make your own.
+المكتبة	Library
+المحرر	Editor
+صور وكلام	Pictures and text
+بتوعي	Mine
+لسه ما حفظتش حاجة. ظبّط كروس هير ودوس احفظ.	Nothing saved yet. Set up a crosshair and press Save.
+مفيش كروس هير بالاسم ده.	No crosshair has that name.
+دوّر على كروس هير	Search crosshairs
+خط تاني	Second line
+نقطة	Dot
+مربع	Square
+معين	Diamond
+أركان	Corners
+الأساسي	Main
+كروس هير تاني فوقه	Add a second crosshair on top
+شيل التاني	Remove the second one
+الأشكال	Parts
+ارسم بيكسل بيكسل	Draw pixel by pixel
+شمال يرسم، يمين يمسح	Left draws, right erases
+لون القلم	Pen colour
+امسح الرسمة	Clear the drawing
+صورة أو GIF	Picture or GIF
+الصورة بتتحط في نص الشاشة. الخلفية الشفافة (PNG) أحلى. الصور بتفضل على جهازك ومش بتدخل في الكود.	The picture goes in the centre of the screen. A transparent background (PNG) looks best. Pictures stay on this PC and aren't part of the code.
+اختار صورة	Choose a picture
+الملف ده مش صورة أقدر أفتحها. جرب PNG أو JPG أو GIF.	That file isn't a picture the app can open. Try PNG, JPG or GIF.
+شيل الصورة	Remove the picture
+حجم الصورة	Picture size
+خلي الصورة لوحدها	Show only the picture
+كلام	Text
+اسمك أو أي كلمة جنب الكروس هير.	Your name or any word next to the crosshair.
+الكلام	Text
+حجم الكلام	Text size
+بعده عن النص	Distance from the centre
+طول بالعرض	Horizontal length
+طول بالطول	Vertical length
+الفراغ	Gap
+طول الخط التاني	Second line length
+بعد الخط التاني	Second line gap
+حجم النقطة	Dot size
+نص قطر الدايرة	Circle radius
+تخانة الدايرة	Circle thickness
+تقطيع الدايرة	Circle breaks
+حجم الإطار	Frame size
+تخانة الإطار	Frame thickness
+حجم السهم	Arrow size
+الإطار الأسود	Black outline
+اللف	Rotation
+النيون	Neon
+انتشار النيون	Neon spread
+{0} ليها كروس هير لوحدها، فاللي هتغيّره هنا مش هيبان فيها.	{0} has its own crosshair, so changes here won't show in it.
+افتح كروس هير لكل لعبة	Open Crosshair per game
+الصورة مش هتدخل في الكود، باقي الشكل بس.	The picture isn't part of the code, only the rest of the shape.
+بتعدل الكروس هير التاني	You're editing the second crosshair
+المكان على الشاشة	Position on screen
+يمين وشمال	Left and right
+فوق وتحت	Up and down
+اظهره جوه اللعبة بس	Show only in game
+اسم الكروس هير	Crosshair name
+امسحه من عندي	Delete from mine
+شاطئ	Beach
+كلاش	Assault rifle
+بندقية	Rifle
+كاتم	Silenced
+تكتيكي	Tactical
+مسدس	Pistol
+ماجنوم	Magnum
+خرطوش	Shotgun
+ليزر	Laser
+ريترو	Retro
+المقطع أطول من 3 ثواني. قصّه وجرب تاني.	The clip is longer than 3 seconds. Trim it and try again.
+مش قادر أشغّل الملف ده. جرب MP3 أو WAV.	The app can't play that file. Try MP3 or WAV.
+الملف ما اتفتحش. جرب واحد تاني.	The file didn't open. Try another one.
+ما قدرتش أنسخ الملف: 	Couldn't copy the file: 
+تسارع الماوس	Mouse acceleration
+نفس حركة الإيد تدي نفس المسافة كل مرة. ده للتصويب، مش بيزود الفريمات.	The same hand movement always covers the same distance. This is for aim, it doesn't raise FPS.
+رسالة Sticky Keys	Sticky Keys message
+بتطلع وتخرّجك من اللعبة لما تدوس Shift خمس مرات.	Pops up and takes you out of the game when you press Shift five times.
+بتطلع	Shows
+مقفولة	Off
+تحسين الألعاب في Borderless	Borderless game optimisation
+تأخير أقل للألعاب اللي شغالة في نافذة أو Borderless.	Lower latency for games in a window or Borderless.
+جدولة كارت الشاشة (HAGS)	Graphics card scheduling (HAGS)
+ممكن يقلل التأخير. لو حسيت بتقطيع رجّعه.	May lower latency. If you feel stutter, undo it.
+تسجيل Xbox في الخلفية	Xbox background recording
+تسجيل Game Bar المستمر بياخد من كارت الشاشة.	Game Bar's constant recording uses the graphics card.
+وضع الألعاب	Game Mode
+ويندوز يدي اللعبة أولوية على البرامج التانية.	Windows gives the game priority over other apps.
+شفافية ويندوز	Windows transparency
+شغل أقل لكارت الشاشة. شكل القوايم هيبقى سادة.	Less work for the graphics card. Menus become plain.
+شغالة	On
+نصايح وإعلانات ويندوز	Windows tips and ads
+اقتراحات بتنزل وتظهر لوحدها.	Suggestions that install and show by themselves.
+نتايج النت في بحث ويندوز	Web results in Windows search
+البحث يبقى في جهازك بس.	Search stays on your PC only.
+استنى قبل برامج البداية	Startup app delay
+ويندوز بيستنى شوية قبل ما يفتح برامج البداية.	Windows waits a little before it opens startup apps.
+بيستنى	Waits
+على طول	Right away
+حركة النوافذ	Window animations
+النوافذ تفتح وتقفل من غير حركة.	Windows open and close without movement.
+مؤثرات سطح المكتب	Desktop effects
+ظل الأيقونات وحركة شريط المهام.	Icon shadows and taskbar movement.
+برامج المتجر في الخلفية	Store apps in the background
+ممكن إشعارات بعض البرامج تقف.	Some apps' notifications may stop.
+في اللاب توب ويندوز ساعات بيختار كارت Intel الضعيف.	On laptops Windows sometimes picks the weaker Intel card.
+تلقائي	Automatic
+الأقوى	Strongest
+تحسينات ملء الشاشة	Fullscreen optimisations
+جرّبها بس لو اللعبة بتقطّع في Fullscreen. مالهاش لازمة في Borderless.	Try it only if the game stutters in Fullscreen. It does nothing in Borderless.
+وقف تجميع الباكتات	Stop packet batching
+الكارت بيستنى يجمع كذا باكت سوا عشان يوفر بطارية.	The card waits to collect several packets at once to save battery.
+الهوائيات شغالة على طول	Keep antennas awake
+من غير توفير طاقة، يبقى مفيش وقت بيضيع في الصحيان.	No power saving, so no time is lost waking up.
+ماتدورش على شبكة تانية	Don't look for another network
+البحث عن راوتر تاني وقت اللعب بيعمل قفزات في البنج.	Searching for another router while you play makes the ping jump.
+فضّل 5GHz	Prefer 5 GHz
+زحمة وتداخل أقل من 2.4GHz لو الراوتر قريب.	Less crowding than 2.4 GHz if the router is close.
+قفل توفير طاقة الكابل	Turn off cable power saving
+كارت الشبكة السلكي بينام بين الباكتات.	The wired network card sleeps between packets.
+قفل Green Ethernet	Turn off Green Ethernet
+توفير طاقة بيزود التأخير في كروت Realtek.	Power saving that adds delay on Realtek cards.
+ابعت الباكت فورًا	Send packets right away
+بيفيد الألعاب اللي بتستخدم TCP بس. ألعاب UDP مش هتفرق معاها.	Helps only games that use TCP. UDP games won't notice.
+ويندوز رفض جزء من التغيير. اللي اتغير تقدر ترجعه من زرار الرجوع.	Windows refused part of the change. Whatever did change can be undone with the undo button.
+إنت رفضت إذن ويندوز، فالإعدادات اللي محتاجاه ما اتغيرتش.	You declined the Windows prompt, so the settings that need it weren't changed.
+التغيير ما كملش: 	The change didn't finish: 
+الرجوع ما كملش: 	The undo didn't finish: 
+مفيش خطة طاقة قديمة محفوظة.	There's no saved power plan to go back to.
+خطة الأداء العالي مش موجودة على الجهاز ده.	The high performance plan isn't on this PC.
+دوس مرتين عشان ترجع للأصل	Double-click to reset
+اختار زرار	Choose a key
+دوس الزرار... (Esc إلغاء)	Press a key... (Esc cancels)
+شيل الزرار	Clear the key
+إلغاء	Cancel
+قطعة واحدة	1 stick
+قطعتين	2 sticks
+ قطع	 sticks
+شارع	Street
+حمام سباحة	Swimming pool
+كازينو	Casino
+اللغة	Language
+آخر صورة خدتها في اللعبة بـ F12 (Steam)	Last screenshot of this game (Steam, F12)
+صورة من الجهاز	Picture from this PC
+صوّر لعبتك بـ F12 وشوف الألوان عليها هي.	Take a screenshot in your game with F12 and see the colours on it.
+الألوان والزووم بيشتغلوا لما اللعبة دي تفتح.	Colours and zoom turn on when this game opens.
+غابة	Forest
+ارجع خطوة	Undo
+قدّم خطوة	Redo
+الزووم	Zoom
+صورة من لعبتك	Picture from your game
+','وسط	Medium
+الكود ده مش كود كروس هير من البرنامج. لازم يبدأ بـ NSH- ويتنسخ كامل.	That isn't a crosshair code from this app. It has to start with NSH- and be copied in full.
+البرنامج مريّح وإنت بتلعب. دوس هنا عشان الصفحة ترجع.	The app is resting while you play. Click here to bring the page back.
+الشرطة	Police
+البيت	House
+الكازينو	Casino
+المخبأ	Hideout
+حصلت مشكلة ورجّعت ألوان الشاشة لأصلها.\n\n	Something went wrong and the screen colours were put back to normal.\n\n
+افتح Crosshair +‎	Open Crosshair +
+اقفل البرنامج	Quit
+عادي	Normal
+دافي	Warm
+بارد	Cool
+أخضر	Green
+بنفسجي	Purple
+أحمر	Red
+ويندوز رفض يشغّل الألوان. اقفل أي مكبّر شاشة شغال وجرب تاني.	Windows refused to start the colours. Close any screen magnifier that is running and try again.
+ويندوز رفض تغيير الألوان على الشاشة دي.	Windows refused to change the colours on this screen.
+كارت الشاشة مش بيسمح بتغيير الإضاءة والجاما.	The graphics card doesn't allow changing light and gamma.
+كارت الشاشة رفض قيم الإضاءة دي. قلّل الجاما أو المناطق الغامقة.	The graphics card refused these light values. Lower the gamma or the dark areas.
+الألوان شغالة	Colours on
+الألوان مقفولة	Colours off
+شغّل RivaTuner عشان العداد	Open RivaTuner to see the counter
+الظلال	Shadows
+الأنوار الإضافية	Extra lights
+ظلال الأنوار	Light shadows
+تظليل الزوايا (HBAO)	Corner shading (HBAO)
+الانعكاسات	Reflections
+غباش البعيد	Distance blur
+غباش الحركة	Motion blur
+تفاصيل الأجسام	Object detail
+العشب	Grass
+مسافة العشب	Grass distance
+دقة الرسم	Render scale
+المستوى العام	Overall level
+اقفل اللعبة الأول. اللعبة بتكتب إعداداتها وهي بتقفل، فالتغيير هيضيع.	Close the game first. It writes its settings when it closes, so the change would be lost.
+ملف إعدادات اللعبة مش موجود. افتح اللعبة مرة واقفلها وجرب تاني.	The game's settings file isn't there. Open the game once, close it and try again.
+ما قدرتش أكتب ملف الإعدادات: 	Couldn't write the settings file: 
+ملفات مؤقتة	Temporary files
+البرامج بتسيبها في فولدر Temp.	Apps leave them in the Temp folder.
+تقارير الأعطال	Crash reports
+ملفات بتتكتب لما برنامج أو لعبة تقع.	Files written when an app or a game crashes.
+كاش ويندوز القديم	Old Windows cache
+كاش إنترنت، بيتعمل تاني لوحده.	Internet cache. It rebuilds itself.
+كاش الشيدرز	Shader cache
+DirectX وNVIDIA وAMD. امسحه بعد تحديث التعريف. أول لعبة بعده ممكن تقطّع كام ثانية.	DirectX, NVIDIA and AMD. Clear it after a driver update. The first game after that may stutter for a few seconds.
+بتاعي	My own
+خط رفيع	Thin line
+قناص	Sniper
+نقط	Dots
+سهم	Arrow
+دايرة	Circle
+سلّم	Ladder
+من غير	None
+تباين	Contrast
+ألوان	Colours
+أفتح	Brighter
+رؤية ليلية	Night vision
+أبيض وأسود	Black and white
+كروس	Cross
+حرف T	T shape
+علامة X	X mark
+دواير	Circles
+إطارات	Frames
+سكوب	Scope
+بيكسل آرت	Pixel art
+قلب	Heart
+جمجمة	Skull
+وش ضاحك	Smiley
+نجمة	Star
+شبح	Ghost
+صاروخ	Rocket
+برق	Lightning
+ماسة	Gem
+تاج	Crown
+قطة	Cat
+زهرة	Flower
+فضائي	Alien
+هدف	Target
+سيف	Sword
+بكسل زائد	Pixel plus
+عين	Eye
+كلاسيك	Classic
+زائد	Plus
+صغير	Small
+دقيق	Fine
+رفيع	Thin
+واسع	Wide
+كبير	Large
+تخين	Thick
+طويل	Long
+مفتوح	Open
+ بنقطة	 with dot
+ نيون	 neon
+ مزدوج	 double
+ X نيون	 X neon
+نقطة {0}	Dot {0}
+نقطة مدورة {0}	Round dot {0}
+دايرة {0}	Circle {0}
+دايرة نيون {0}	Neon circle {0}
+مربع {0}	Square {0}
+معين {0}	Diamond {0}
+أركان {0}	Corners {0}
+كاميرا {0}	Camera {0}
+سهم {0}	Arrow {0}
+سهم ونقطة {0}	Arrow and dot {0}
+قناص {0}	Sniper {0}
+هولو {0}	Holo {0}
+رادار {0}	Radar {0}
+داخلي	Inner
+الأساسية	Main looks
+إضافية	More looks
+كشف الخصم	Spot the enemy
+سينما	Cinema
+راحة العين	Easy on the eyes
+كاشف الضل	Shadow finder
+صياد الليل	Night stalker
+أحمر واضح	Clear red
+أصفر واضح	Clear yellow
+بنفسجي واضح	Clear purple
+ضباب خفيف	Light fog
+تلج	Snow
+صحرا	Desert
+رمادي وهدف	Grey and target
+فيلم قديم	Old film
+بني كلاسيك	Classic sepia
+مدينة مطر	Rainy city
+غروب ناعم	Soft sunset
+سايبر	Cyber
+أكشن	Action
+رعب	Horror
+كارتون	Cartoon
+باستيل	Pastel
+قبل النوم	Before bed
+ضوء شمعة	Candlelight
+هادي	Calm
+ضد الوهج	Anti-glare
+الرئيسية	Home
+الكروس هير	Crosshair
+الألوان	Colours
+جوه اللعبة	In game
+الفريمات	FPS
+البنج	Ping
+الإعدادات	Settings
+{0}: {1:0} دقيقة	{0}: {1:0} minutes
+، متوسط {0:0} فريم	, {0:0} FPS on average
+دهبي	Gold
+سماوي	Sky blue
+اخفيه جنب الساعة	Hide next to the clock
+تكبير	Maximise
+تصغير	Minimise
+اللعبة شغالة: 	Game running: 
+مستني أي لعبة تملا الشاشة	Waiting for any full-screen game
+مستني 	Waiting for 
+الكود اتنسخ. ابعته لأي حد عنده البرنامج.	Code copied. Send it to anyone who has the app.
+برنامج تاني ماسك الحافظة. جرب تاني.	Another app is using the clipboard. Try again.
+أي لعبة	Any game
+أي لعبة تملا الشاشة	Any full-screen game
+الملف ده مش صورة أقدر أفتحها. جرب PNG أو JPG.	That file isn't a picture the app can open. Try PNG or JPG.
+صور|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.webp	Pictures|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.webp
+كروس هير	Crosshair
+كروس كلاسيك	Classic cross
+إظهار وإخفاء الكروس هير	Show and hide the crosshair
+فتح البرنامج فوق اللعبة	Open the app over the game
+تشغيل وقفل الألوان	Turn colours on and off
+المود المفضل اللي بعده	Next favourite look
+شوف قبل وبعد (وإنت دايس)	See before and after (while held)
+إظهار وإخفاء عداد الفريمات	Show and hide the frame counter
+إنت رفضت إذن ويندوز، فتعريف NVIDIA ما اتغيرش.	You declined the Windows prompt, so the NVIDIA driver wasn't changed.
+تعريف NVIDIA رفض التغيير (كود {0})، فمفيش حاجة اتغيرت فيه.	The NVIDIA driver refused the change (code {0}), so nothing in it changed.
+شغال	On
+مقفول	Off
+تحسين ويندوز	Windows boost
+Potato وNVIDIA	Potato and NVIDIA
+جهازي	My PC
+العداد والاختبار	Counter and test
+الدقة	Resolution
+الماوس	Mouse
+البرامج والتنضيف	Apps and cleaning
+الجلسة	Session
+البرنامج يجهّز كل حاجة لما اللعبة تفتح، ويرجّعها لما تقفل.	The app gets everything ready when the game opens, and puts it back when it closes.
+إعدادات بتفرق في اللعب، وكلها بترجع بضغطة. الفرق بيختلف من جهاز لجهاز.	Settings that matter while you play. All of them go back with one press. How much they help depends on your PC.
+خطة الأداء العالي	High performance plan
+المعالج مايبطأش عشان يوفر كهربا. على البطارية هتخلص أسرع.	The processor doesn't slow down to save power. On battery it runs out faster.
+ويندوز	Windows
+عادية	Normal
+أداء عالي	High performance
+كارت NVIDIA على أقصى أداء	NVIDIA card at full speed
+الكارت مايبطأش وإنت في اللعبة دي بس.	The card doesn't slow down, in this game only.
+لعبتك	Your game
+أقصى أداء	Full speed
+هدّي البرامج التانية وأنا بلعب	Calm other apps while I play
+المتصفحات وبرامج المزامنة تاخد أولوية أقل، وترجع بعد اللعبة.	Browsers and sync apps get lower priority, and go back after the game.
+هادية	Calm
+تمام. فيه حاجات هتبان بعد ما تعمل ريستارت للجهاز.	Done. Some of it will show after you restart the PC.
+رجّع كله	Undo all
+هرجّع كل حاجة البرنامج غيّرها في صفحة الفريمات لأصلها، في كل الألعاب. تمام؟	This puts back everything the app changed on the FPS page, in every game. OK?
+كله رجع زي الأول.	Everything is back as it was.
+تغييرات شغالة دلوقتي: {0}. القيم القديمة محفوظة.	Changes active now: {0}. The old values are saved.
+مفيش أي تغيير من البرنامج دلوقتي.	The app hasn't changed anything right now.
+بضغطة واحدة	One press
+أختار بنفسي	Choose myself
+كله مظبوط	All set
+حاجات ممكن تتظبط: {0}	Can be improved: {0}
+القيم القديمة بتتكتب الأول، فكله بيرجع بضغطة.	Old values are written down first, so everything goes back with one press.
+ظبّط كله	Set it all
+هغيّر {0} إعدادات. القيم القديمة هتتحفظ وتقدر ترجعها. ويندوز ممكن يطلب إذنك مرة. تمام؟	This changes {0} settings. The old values are saved and you can put them back. Windows may ask for permission once. OK?
+برامج تقيلة مفتوحة: 	Heavy apps open: 
+، 	, 
+الحاجات اللي على حسب ذوقك مش بتتغير من هنا. هتلاقيها في «أختار بنفسي».	Things that are a matter of taste aren't changed from here. Find them under “Choose myself”.
+على ذوقك	Your taste
+محتاج إذن	Needs permission
+مظبوط من الأول	Already right
+قبل ما تمسح البرنامج من الجهاز دوس "رجّع كله" فوق.	Before you remove the app from this PC, press "Undo all" above.
+اختار لعبتك من فوق الأول. الإعدادات دي بتتحط للعبة واحدة بس.	Choose your game above first. These settings are for one game only.
+ده لكروت NVIDIA بس، ومش لاقي التعريف بتاعها على الجهاز ده.	This is only for NVIDIA cards, and their driver isn't on this PC.
+اتحفظ. هيبان لما تفتح اللعبة من الأول.	Saved. It shows the next time you open the game.
+خفيف	Light
+وسط	Medium
+بطاطس	Full potato
+قوة Potato	Potato strength
+الأرض والحيطان بتبقى سادة، فالخصم بيبان أسرع والكارت بيرتاح.	Floors and walls become plain, so enemies stand out sooner and the card has less to do.
+شغّل Potato	Turn on Potato
+شغال مع ألعاب DirectX 9 لحد 11. في DirectX 12 وVulkan مش هيفرق.	Works with games on DirectX 9 to 11. It does nothing in DirectX 12 and Vulkan.
+البرنامج ما بيدخلش اللعبة: بيغيّر إعداد في التعريف بس، وقفل السويتش بيرجّعه زي ما كان.	The app doesn't enter the game: it only changes a driver setting, and turning the switch off puts it back as it was.
+تعريف NVIDIA	NVIDIA driver
+للعبة دي بس.	For this game only.
+الكارت مايبطأش عشان يوفر كهربا.	The card doesn't slow down to save power.
+تأخير أقل	Lower latency
+المعالج بيجهّز صورة واحدة بس قدام.	The processor prepares only one picture ahead.
+حد الفريمات: {0}	Frame limit: {0}
+أقل من سرعة شاشتك بشوية، فالحركة تبقى أهدى والجهاز أبرد.	A little under your screen's speed, so movement is calmer and the PC cooler.
+اتكتب في إعدادات اللعبة.	Written to the game's settings.
+إعدادات ROB RUN نفسها	ROB RUN's own settings
+بيكتب في ملف إعدادات اللعبة وهي مقفولة، نفس اللي تقدر تختاره من قوايمها.	Writes to the game's settings file while it is closed, the same things you can pick in its menus.
+واضحة وسريعة	Clear and fast
+أكتر فريمات	Most FPS
+رجّع إعداداتي	Put my settings back
+المعالج	Processor
+خيوط: {0}	Threads: {0}
+كارت الشاشة	Graphics card
+عندك كارتين. اتأكد إن اللعبة على القوي.	You have two cards. Make sure the game uses the strong one.
+الرامات	Memory
+{0} MHz، {1}	{0} MHz, {1}
+قطعتين أسرع من واحدة في الألعاب.	Two sticks are faster than one in games.
+الشاشة	Screen
+شاشتك بتقدر على {0} Hz. غيّرها من إعدادات العرض في ويندوز.	Your screen can do {0} Hz. Change it in Windows display settings.
+افتح اللعبة والعب عادي، والبرنامج يقيس 20 ثانية ويقولك المعالج ولا الكارت.	Open the game and play as usual. The app measures for 20 seconds and tells you if it's the processor or the graphics card.
+مين اللي معطّلني؟	What's holding me back?
+إنت واصل لسرعة شاشتك ({0} فريم على {1} Hz). مفيش حاجة معطّلاك.	You've reached your screen's speed ({0} FPS on {1} Hz). Nothing is holding you back.
+كارت الشاشة على آخره ({0}%). قلّل الدقة أو الظلال، أو جرّب Potato.	The graphics card is at its limit ({0}%). Lower the resolution or the shadows, or try Potato.
+المعالج على آخره ({0}%). اقفل البرامج التقيلة، وقلّل مسافة الرؤية وعدد الحاجات في اللعبة.	The processor is at its limit ({0}%). Close heavy apps, and lower view distance and crowd settings in the game.
+لا الكارت ({0}%) ولا المعالج ({1}%) على آخرهم. غالبًا خيط واحد من اللعبة هو اللي واصل لآخره، أو فيه حد للفريمات.	Neither the graphics card ({0}%) nor the processor ({1}%) is at its limit. Most likely one thread of the game is, or something limits the frames.
+مستني اللعبة... ارجع لها والعب عادي.	Waiting for the game... go back to it and play as usual.
+بقيس...	Measuring...
+ما لقيتش أرقام. شغّل RivaTuner وافتح اللعبة وجرب تاني.	No numbers found. Open RivaTuner and the game, then try again.
+العينة قليلة. جرب تاني وخليك في اللعبة.	Too few samples. Try again and stay in the game.
+القياس خلص، ارجع للبرنامج	Measuring is done, go back to the app
+RivaTuner مش شغال	RivaTuner isn't running
+إزاي؟	How?
+افتح MSI Afterburner، وRivaTuner بيفتح معاه. الأرقام بتيجي منه، لأن البرنامج مش بيدخل جوه اللعبة عشان يقيس.	Open MSI Afterburner and RivaTuner opens with it. The numbers come from there, because the app doesn't enter the game to measure.
+العداد والقياس محتاجينه.	The counter and the test need it.
+عداد الفريمات	FPS counter
+في ركن الشاشة	In the corner of the screen
+أوطى 1% جنب المتوسط	Lowest 1% next to the average
+ده اللي بيبيّن التقطيع.	This is the one that shows stutter.
+المكان	Position
+فوق شمال	Top left
+فوق يمين	Top right
+تحت شمال	Bottom left
+تحت يمين	Bottom right
+الحجم	Size
+اللون	Colour
+زرار يظهره ويخفيه	Key to show and hide it
+لسه	Not yet
+أوطى 1%: {0:0}	Lowest 1%: {0:0}
+أوطى 0.1%: {0:0}	Lowest 0.1%: {0:0}
+وقفات: {0}	Freezes: {0}
+قيس قبل ما تغيّر حاجة، وبعدها قيس تاني في نفس المكان من اللعبة.	Measure before you change anything, then measure again in the same place in the game.
+قبل وبعد	Before and after
+20 ثانية لعب عادي في كل مرة.	20 seconds of normal play each time.
+قبل	Before
+بعد	After
+قيس قبل	Measure before
+قيس بعد	Measure after
+القياس بيختلف كام في المية من مرة للتانية لوحده. فرق أقل من 3% مش فرق حقيقي.	The result changes a few percent from run to run on its own. Under 3% isn't a real difference.
+زاد {0:0}% في المتوسط.	{0:0}% higher on average.
+المتوسط زي ما هو، بس أسوأ اللحظات اتحسنت {0:0}%: تقطيع أقل.	The average is the same, but the worst moments are {0:0}% better, so there's less stutter.
+قل {0:0}%. رجّع القديم من زرار "رجّع كله".	{0:0}% lower. Go back with "Undo all".
+مفيش فرق حقيقي على جهازك في المكان ده.	No real difference on this PC in that place.
+مش قادر أقرا دقات الشاشة دي.	Can't read this screen's resolutions.
+الكارت هيرسم {0:0}% من البيكسلات. فريمات أكتر وصورة أقل وضوح.	The card will draw {0:0}% of the pixels. More frames and a less sharp picture.
+دي دقة شاشتك أو أعلى، فمش هتزود فريمات.	This is your screen's resolution or higher, so it won't raise FPS.
+دلوقتي	Now
+مفيش دقة مخصوصة للعبة. جرّب واحدة 5 ثواني، ولو عجبتك هتشتغل مع اللعبة بس.	No special resolution for the game. Try one for 5 seconds, and if you like it, it's used with the game only.
+مع اللعبة: {0}. بترجع لوحدها لما اللعبة تقفل.	With the game: {0}. It goes back by itself when the game closes.
+جرّبها	Try it
+شيل الدقة دي	Remove this resolution
+؟	?
+حرّك الماوس بسرعة 4 ثواني، والبرنامج يعد كام مرة بيبعت مكانه في الثانية.	Move the mouse fast for 4 seconds. The app counts how many times a second it reports its position.
+ابدأ	Start
+حرّك الماوس بسرعة...	Move the mouse fast...
+الحركة كانت قليلة. جرب تاني وحرّكه بسرعة طول الوقت.	Too little movement. Try again and keep it moving fast the whole time.
+بطيء شوية. لو برنامج الماوس فيه Polling Rate خليه 1000.	A bit slow. If your mouse software has a Polling Rate, set it to 1000.
+تمام للألعاب. أعلى من كده مش هتحس بيه، وبياخد من المعالج.	Good for games. You won't feel anything higher, and it costs processor time.
+سرعة الماوس الحقيقية	Real mouse speed
+حركة الماوس	Mouse movement
+الحساسية نفسها ظبّطها من جوه اللعبة، مش من ويندوز.	Set the sensitivity itself inside the game, not in Windows.
+إعدادات الماوس في ويندوز	Mouse settings in Windows
+برامج تقيلة	Heavy apps
+التنضيف	Cleaning
+برامج البداية	Startup apps
+اقفلها مع اللعبة	Close them with the game
+مفيش برامج تقيلة مفتوحة.	No heavy apps are open.
+البرنامج بيطلب منها تقفل لما اللعبة تفتح، ويفتحها تاني لما اللعبة تقفل. لو فيها شغل مش محفوظ هتسألك الأول.	The app asks them to close when the game opens, and opens them again when it closes. If something isn't saved, they ask you first.
+{0:0} MB من الرامات	{0:0} MB of memory
+مش مفتوح دلوقتي.	Not open right now.
+اختار لعبة من فوق عشان ده يشتغل.	Choose a game above for this to work.
+Discord وSpotify وSteam وبرامج الحماية والتعريفات مش بتظهر هنا عن قصد.	Discord, Spotify, Steam, security apps and drivers are left out of this list on purpose.
+نضّف	Clean
+علّم على حاجة الأول.	Tick something first.
+هتتمسح نهائيًا الملفات القديمة بتاعة: {0}. تمام؟	This permanently deletes the old files of: {0}. OK?
+اتفضّى {0}.	Freed {0}.
+فضّي مساحة	Free up space
+بس الملفات اللي ما حدش لمسها من يوم. ده بيفضّي مساحة، مش بيزود الفريمات.	Only files nobody touched for a day. This frees space, it doesn't raise FPS.
+سلة المحذوفات مش هنا: فضّيها من سطح المكتب بعد ما تبص فيها.	The Recycle Bin isn't here: empty it from the desktop after you look inside.
+{0} برامج بتفتح مع ويندوز	{0} apps open with Windows
+السويتش بيمنعها تفتح لوحدها بس. البرنامج نفسه بيفضل موجود.	The switch only stops them opening by themselves. The app itself stays.
+إعدادات ويندوز	Windows settings
+لكل المستخدمين	For all users
+مفيش برامج.	No apps.
+اللي مكتوب جنبه "لكل المستخدمين" غيّره من إعدادات ويندوز. سيب برامج الصوت والماوس والحماية شغالة.	Change the ones marked "For all users" in Windows settings. Leave sound, mouse and security apps on.
+اللعبة تفتح	Game opens
+إعدادك يشتغل	Your setup starts
+البرامج تهدى	Apps calm down
+إنت بتلعب	You play
+كله يرجع	All goes back
+سيب البرنامج يظبط كل حاجة	Let the app handle everything
+كله بيرجع لوحده لما اللعبة تقفل.	Everything goes back by itself when the game closes.
+اللي شغال دلوقتي	What's on now
+{0:0} دقيقة، {1} ضربة، {2:0} دقيقة تصويب	{0:0} minutes, {1} shots, {2:0} minutes aiming
+اللعبة	Game
+لازم تختار لعبة عشان ده يشتغل.	You have to choose a game for this to work.
+إعدادك	Your setup
+احفظ كروس هير وألوان مع بعض من الرئيسية عشان تختارهم هنا.	Save a crosshair and colours together on Home to choose them here.
+ملخص بعد كل لعبة	Summary after each game
+المدة والفريمات، سطر صغير في ركن الشاشة.	Time and frames, one small line in the corner of the screen.
+آخر 7 أيام، بالدقيقة	Last 7 days, in minutes
+لسه مفيش. اختار لعبة وسيب البرنامج مفتوح وإنت بتلعب.	Nothing yet. Choose a game and keep the app open while you play.
+آخر الألعاب	Last games
+{0}، {1:0} دقيقة	{0}, {1:0} minutes
+تمام. فيه إعداد هيشتغل بعد ما تعمل ريستارت للجهاز.	Done. One setting starts working after you restart the PC.
+رجّعه	Undo
+مظبوط	Set
+ظبّطه (محتاج إذن)	Set it (needs permission)
+ظبّطه	Set it
+هغيّر الإعدادات اللي مش مظبوطة. القيم القديمة هتتحفظ وتقدر ترجعها. 	This changes the settings that aren't right. The old values are saved and you can put them back. 
+النت هيقطع كام ثانية. 	The internet drops for a few seconds. 
+تمام؟	OK?
+رجّع كله زي الأول	Put everything back
+الشاشة رفضت الدقة دي.	The screen refused this resolution.
+عجبتني، شغّلها مع اللعبة	I like it, use it with the game
+لأ	No
+الصورة تمام؟ هترجع لوحدها بعد {0} ثانية.	Does the picture look right? It goes back by itself in {0} seconds.
+لسه ما اتقاسش.	Not measured yet.
+ابدأ القياس	Start measuring
+وقّف القياس	Stop measuring
+لحد السيرفر: 	To the server: 
+لحد الراوتر: 	To the router: 
+مفيش رد.	No reply.
+{0:0} ms في المتوسط، تذبذب {1:0.0} ms، ضايع {2}%	{0:0} ms on average, jitter {1:0.0} ms, lost {2}%
+اعرف التأخير جاي من بيتك ولا من برّه، وظبّط كارت النت.	Find out if the delay comes from your home or from outside, and set up your network card.
+مفيش اتصال	No connection
+وصّل النت وافتح الصفحة تاني.	Connect to the internet and open the page again.
+واي فاي	Wi-Fi
+كابل	Cable
+، {0} Mbps	, {0} Mbps
+السيرفر	Server
+عنوان السيرفر	Server address
+لو رقم الراوتر عالي أو بيتذبذب فالمشكلة من الواي فاي عندك. لو الراوتر كويس والسيرفر عالي فالمشكلة من الشركة أو بعد السيرفر.	If the router's number is high or jumps, the problem is your Wi-Fi. If the router is fine and the server is high, it's your provider or further away.
+كارت النت	Network card
+مش لاقي كارت نت أقدر أظبطه.	No network card here that the app can set up.
+الأزرار	Keys
+لو الأزرار مش شغالة جوه اللعبة، غالبًا اللعبة شغالة كمسؤول. شغّل البرنامج كمسؤول هو كمان. في اللاب توب ممكن F2 تحتاج Fn.	If the keys don't work in the game, it probably runs as administrator. Run the app as administrator too. On laptops F2 may need Fn.
+لون البرنامج	App colour
+طريقة العرض	Display mode
+خلي اللعبة على Borderless أو Windowed Fullscreen من إعداداتها. في Exclusive Fullscreen الكروس هير والزووم مش هيبانوا.	Set the game to Borderless or Windowed Fullscreen in its settings. In Exclusive Fullscreen the crosshair and the zoom won't show.
+مسموح في لعبتي؟	Is it allowed in my game?
+البرنامج مش بيقرأ اللعبة ولا بيعدل فيها، كله من ويندوز. بس كل لعبة ليها قوانينها، والزووم وDark Boost بالذات ممكن يتمنعوا في بعض الألعاب التنافسية. راجع قوانين لعبتك الأول.	The app doesn't read or change the game, everything goes through Windows. Every game has its own rules though, and zoom and Dark Boost in particular may be banned in some competitive games. Check your game's rules first.
+بياناتك	Your data
+كله محفوظ على جهازك بس. البرنامج مش بيبعت أي حاجة على النت، غير البنج لما تدوس ابدأ القياس.	Everything stays on this PC. The app sends nothing to the internet, except the ping when you press Start measuring.
+افتح المجلد	Open the folder
+اقفل البرنامج خالص	Quit the app completely
+التصويب والضرب	Aiming and shooting
+الأسلحة	Weapons
+الزووم وDark Boost	Zoom and Dark Boost
+أصوات الطلقات	Shot sounds
+كروس هير لكل لعبة	Crosshair per game
+كله بيحصل فوق الشاشة. البرنامج بيشوف الزراير اللي بتدوسها بس، وما بيقراش اللعبة.	It all happens on top of the screen. The app only sees the keys you press, it doesn't read the game.
+زوّد لعبة	Add a game
+جرّب هنا: كليك يضرب، كليك يمين يصوّب، وWASD يمشي.	Try it here: click shoots, right click aims, WASD walks.
+المشهد	Scene
+ليل	Night
+رمادي	Grey
+نهار	Day
+نقطة 3	Dot 3
+نقطة مدورة 4	Round dot 4
+صغير نيون	Small neon
+رفيع X	Thin X
+دايرة 8	Circle 8
+قناص 20	Sniper 20
+ولا حاجة	Nothing
+يفتح	Opens up
+ينط لفوق	Jumps up
+يبيضّ لحظة	Flashes white
+بيظهر فين	Where it shows
+في كل مكان	Everywhere
+جوه اللعبة بس	In game only
+في نص إيه	In the middle of
+شباك اللعبة	Game window
+لو بتلعب في شباك مش مالي الشاشة، اختار شباك اللعبة.	If you play in a window that doesn't fill the screen, choose Game window.
+وقت التصويب (كليك يمين)	While aiming (right click)
+سيبه زي ما هو	Leave it as it is
+اخفيه	Hide it
+غيّره	Change it
+دلوقتي: 	Now: 
+حط الكروس هير الحالي	Use the current crosshair
+لما تضرب	When you shoot
+قد إيه	How much
+يفتح مع المشي (WASD)	Opens while walking (WASD)
+يتغير لوحده عشان يبان	Changes by itself to stand out
+بيبص على الشاشة حوالين الكروس هير ويختار أكتر لون باين.	Looks at the screen around the crosshair and picks the colour that stands out most.
+كروس هير لكل سلاح	A crosshair for each weapon
+بيتغير لما تدوس زرار السلاح في اللعبة.	Changes when you press the weapon's key in the game.
+سلاح {0}	Weapon {0}
+الكروس هير العادي	The usual crosshair
+زرار سلاح {0}	Weapon {0} key
+نفس الزرار اللي بتختار بيه السلاح في اللعبة.	The same key that picks the weapon in the game.
+البرنامج ما بيقراش اللعبة، بيشوف الزرار اللي دوسته بس. فلو غيّرت السلاح ببكرة الماوس مش هيعرف.	The app doesn't read the game, it only sees the key you pressed. If you switch weapons with the mouse wheel, it won't know.
+الكروس هير بتاعه	Its crosshair
+شيله	Remove
+زائد بنقطة	Plus with dot
+أركان 9	Corners 9
+المستويات والزراير	Levels and keys
+الصورة	Picture
+ألعابي	My games
+ويندوز رفض يشغّل العدسة. اقفل مكبّر ويندوز لو شغال، وافتح البرنامج تاني.	Windows refused to start the lens. Close the Windows magnifier if it's running, and open the app again.
+بتعدّل زووم {0} لوحدها.	You're changing the zoom of {0} only.
+ارجع لزووم كل الألعاب	Back to the zoom for all games
+الزووم مالي الشاشة كلها.	The zoom fills the whole screen.
+اسحب العدسة لأي مكان، واسحب النقطة البيضا عشان تكبّرها.	Drag the lens anywhere, and drag the white dot to resize it.
+شغّل الزووم	Turn on zoom
+شغّل الفتحة	Play opening
+المستوى {0}	Level {0}
+طول ما أنا دايس	While I hold it
+دوسة تفتح ودوسة تقفل	Press to open, press to close
+الزرار	Key
+اختار زرار عشان يشتغل.	Choose a key for it to work.
+زرار تاني	Second key
+زرار دراع مثلًا.	A controller button, for example.
+التكبير	Zoom strength
+وإنت فاتح الزووم	While the zoom is open
+كبّر أكتر	Zoom in more
+صغّر	Zoom out
+ارجع للتكبير الأصلي	Back to the original zoom
+يمشي مع الماوس	Follow the mouse
+دوسة تشغّلها ودوسة تقفلها.	Press once to turn it on, again to turn it off.
+بكرة الماوس تكبّر وتصغّر	Mouse wheel zooms in and out
+اللعبة هتحس بالبكرة هي كمان.	The game feels the wheel too.
+كل دوسة بتزوّد	Each press adds
+افتكر آخر تكبير	Remember the last zoom
+المرة الجاية يفتح على نفس اللي سبته.	Next time it opens where you left it.
+سرعة الماوس مع الزووم	Mouse speed while zoomed
+على قد الزووم	Match the zoom
+أنا أحدد	I choose
+من السرعة العادية	Of the normal speed
+بيغيّر سرعة مؤشر ويندوز، فمش كل الألعاب بتتأثر. بترجع زي ما كانت أول ما الزووم يقفل.	It changes the Windows pointer speed, so not every game is affected. It goes back as soon as the zoom closes.
+الحركة	Movement
+فتحة ناعمة	Smooth opening
+المدة	Duration
+ ث	 s
+استنى قبل ما يفتح	Wait before opening
+الدوسة الأقصر من كده مش هتفتح حاجة.	A press shorter than this opens nothing.
+لون تاني	Other colour
+شكل العدسة	Lens shape
+مدورة	Round
+مربعة	Square
+عريضة	Wide
+الشاشة كلها	Whole screen
+الوضوح	Opacity
+الإطار	Frame
+التخانة	Thickness
+جودة الصورة	Picture quality
+ناعمة: مفيش مربعات باينة وقت التكبير.	Smooth: no visible blocks when zoomed in.
+حادة: كل بيكسل زي ما هو، من غير تنعيم.	Sharp: every pixel as it is, with no smoothing.
+ناعمة	Smooth
+حادة	Sharp
+خفيف على الجهاز	Light on the PC
+صور أقل في الثانية جوه العدسة بس.	Fewer pictures per second, inside the lens only.
+علامة النص	Centre mark
+سيب الكروس هير بتاعي باين	Keep my crosshair visible
+فلتر جوه العدسة	Filter inside the lens
+الألوان دي جوه العدسة بس.	These colours are inside the lens only.
+الزووم مالي الشاشة كلها، فمالوش مكان تختاره. غيّر الشكل من تاب الصورة.	The zoom fills the whole screen, so there's no place to choose. Change the shape on the Picture tab.
+في النص	In the middle
+فوق الكروس هير بالظبط.	Exactly on the crosshair.
+في ركن	In a corner
+اللعبة تفضل باينة.	The game stays visible.
+مكان بتاعي	My own place
+اسحبها في الصورة اللي فوق.	Drag it in the picture above.
+مع الماوس	With the mouse
+بتكبّر اللي المؤشر عليه.	Zooms what the pointer is on.
+العدسة دايمًا بتكبّر النقطة اللي الكروس هير عليها، حتى لو هي نفسها في مكان تاني.	The lens always zooms the point your crosshair is on, even when the lens itself is somewhere else.
+كل الألعاب	All games
+لأي لعبة مالهاش زووم لوحدها.	For any game without its own zoom.
+ليها زووم لوحدها.	Has its own zoom.
+زووم لكل لعبة	Zoom per game
+اللي مختارها هي اللي بتتعدّل في التابات التانية.	The one you pick is the one the other tabs change.
+شيل زووم 	Remove the zoom of 
+مشاركة	Sharing
+ابعت الزووم ده لصاحبك	Send this zoom to a friend
+انسخ كودي	Copy my code
+حط كود	Paste a code
+الكود فيه الشكل والإعدادات. زراير كل واحد بتفضل بتاعته.	The code holds the shape and settings. Everyone keeps their own keys.
+حط كود الزووم (بيبدأ بـ NSZ-)	Paste the zoom code (starts with NSZ-)
+الكود ده مش كود زووم من البرنامج. لازم يبدأ بـ NSZ- ويتنسخ كامل.	That isn't a zoom code from this app. It has to start with NSZ- and be copied in full.
+دوس مطوّل وشوفه كله	Hold to see all of it
+زرارك	Your key
+مهم تعرف	Good to know
+بيتحط فوق الألوان اللي إنت مختارها، ووقت اللعب بس. سطح المكتب مش بيتغير.	It goes on top of the colours you chose, and only while playing. The desktop doesn't change.
+الصورة اللي فوق مثال. مفيش أي تعديل في ملفات اللعبة.	The picture above is an example. No game files are changed.
+قوة Dark Boost	Dark Boost strength
+الأماكن الضلمة بس بتنوّر، والأبيض يفضل أبيض.	Only dark places get brighter, and white stays white.
+الأماكن الضلمة	Dark areas
+لون الضل	Shadow colour
+بيدخل ويخرج في قد إيه	How fast it comes and goes
+{0:0.0} ث	{0:0.0} s
+صوت|*.mp3;*.wav	Sound|*.mp3;*.wav
+صوتك إنت	Your own sound
+هات ملف	Choose a file
+MP3 أو WAV لحد 3 ثواني. بيفضل على جهازك.	MP3 or WAV up to 3 seconds. It stays on this PC.
+استخدمه	Use it
+اسمع	Listen
+الصوت. دوس عشان تسمع	Sound. Press to listen
+الملف بتاعك	Your file
+صوت مع كل ضربة	Sound with every shot
+فوق صوت اللعبة نفسها، وإنت بس اللي بتسمعه.	On top of the game's own sound, and only you hear it.
+علوّ الصوت	Loudness
+لو فضلت دايس	If you keep holding
+طلقة مع كل كليك	One shot per click
+بيفضل يضرب	Keeps firing
+طلقات في الثانية	Shots per second
+حتى لو مؤشر الماوس ظاهر	Even when the mouse pointer shows
+مقفولة: ساكت في القوايم والمخزن.	Off: silent in menus and the inventory.
+البرنامج بيشوف الكليك بس، فمش هيعرف إن الذخيرة خلصت أو إنك ماسك سكينة.	The app only sees the click, so it can't know you're out of ammo or holding a knife.
+دوس تديها الكروس هير بتاعك	Press to give it your crosshair
+حدّثه	Update
+تحط الكروس هير بتاعك دلوقتي مكان بتاع {0}؟	Put your current crosshair in place of the one for {0}?
+بيتحط لوحده بمكانه لما اللعبة تيجي قدامك، وبتاعك يرجع لما تخرج منها.	It appears in its place by itself when the game comes to the front, and yours returns when you leave.
+على جهازك	On this PC
+ألعابك	Your games
+ما لقيتش ألعاب Steam. افتح لعبتك وزوّدها من الزرار اللي فوق.	No Steam games found. Open your game and add it with the button above.
+الألوان: 	Colours: 
+، من غير ألوان	, no colours
+شغّل	Use
+امسح	Delete
+تمسح «{0}»؟	Delete “{0}”?
+احفظ الوضع الحالي	Save the current setup
+اسم الوضع	Setup name
+وضعي	My setup
+أي حاجة تدوس عليها بتظهر على شاشتك على طول.	Anything you press shows on your screen right away.
+كروس هير سريع	Quick crosshairs
+كل الكروس هيرات	All crosshairs
+ألوان سريعة	Quick colours
+كل المودات	All looks
+أوضاع كاملة	Full setups
+شغّل الألوان	Turn on colours
+المودات	Looks
+تحكم كامل	Full control
+المنحنيات	Curves
+أزرار وخيارات	Keys and options
+بتتغير على الشاشة كلها وقت اللعب، وبترجع لأصلها أول ما تخرج من اللعبة.	Changes the whole screen while you play, and goes back to normal as soon as you leave the game.
+مخصص	Custom
+موداتي	My looks
+مفيش مود بالاسم ده. امسح البحث عشان تشوفهم كلهم.	No look has that name. Clear the search to see them all.
+ضيفه للمفضلة	Add to favourites
+شيله من المفضلة	Remove from favourites
+امسح المود	Delete look
+دوّر على مود	Search looks
+المود الحالي	Current look
+قوة المود	Look strength
+احفظه عندي	Save to mine
+بحث	Search
+انسخ كود	Copy code
+اسم المود	Look name
+مودي	My look
+حط كود الألوان (بيبدأ بـ NSC-)	Paste the colour code (starts with NSC-)
+الكود ده مش كود ألوان من البرنامج. لازم يبدأ بـ NSC- ويتنسخ كامل.	That isn't a colour code from this app. It has to start with NSC- and be copied in full.
+التشبع	Saturation
+الحيوية (بتحافظ على لون البشرة)	Vibrance (keeps skin tones)
+التباين	Contrast amount
+السطوع	Brightness
+الدفا	Warmth
+أخضر / وردي	Green / pink
+لف الألوان	Hue shift
+أزرق	Blue
+الإضاءة	Light
+المناطق الغامقة	Dark parts
+المناطق الفاتحة	Bright parts
+درجة الأسود	Black level
+القوة (Punch)	Punch
+الجاما	Gamma
+تمييز الألوان	Colour vision
+لو فيه ألوان بتلخبط بينها، اختار نوعك والبرنامج يباعد بينها.	If some colours look alike to you, choose your type and the app pulls them apart.
+ضعف الأحمر	Weak red
+ضعف الأخضر	Weak green
+ضعف الأزرق	Weak blue
+رجّع كله للأصل	Reset everything
+احفظه مود	Save as a look
+الكل	All
+افرد المنحنى	Straighten the curve
+على الشمال الغامق وعلى اليمين الفاتح. اسحب أي نقطة لفوق عشان تنوّر المنطقة دي، ولتحت عشان تغمّقها.	Dark is on the left, bright is on the right. Drag a point up to brighten that area, or down to darken it.
+شيلها	Remove it
+نقطة مدورة	Round dot
+حط كود الكروس هير (بيبدأ بـ NSH-)	Paste the crosshair code (starts with NSH-)
+الماوس والكيبورد	Mouse and keyboard
+كارت الشاشة والشاشة	Graphics card and screen
+تمام	OK
+العداد والحد	Counter & limit
+اختبار الفريمات	FPS test
+متقدم	Advanced
+تسريع الفريمات	Boost FPS
+النظام	System
+لعبتي	My game
+سرعة الشاشة	Screen speed
+الشاشة تشتغل على أعلى سرعة ليها. بتتغير من إعدادات العرض في ويندوز.	The screen runs at its highest speed. This is changed in the Windows display settings.
+تعريف NVIDIA على أقصى أداء	NVIDIA driver at full performance
+المعالج والطاقة	Processor and power
+المعالج مايبطأش عشان يوفر كهربا.	The processor does not slow down to save power.
+للأجهزة المكتبية بس	Desktop PCs only
+رجّع كل حاجة	Undo everything
+مفيش حاجة شغالة لسه: جهازك زي ما هو.	Nothing is on yet: your PC is as it was.
+اختار لعبتك من فوق الأول	Pick your game above first
+الإعدادات دي بتتحط للعبة واحدة بس.	These settings are made for one game only.
+شغّل التسريع	Turn the boost on
+اقفل التسريع	Turn the boost off
+هرجّع إعدادات التسريع لأصلها. تمام؟	This puts the boost settings back as they were. OK?
+{0} من {1} إعدادات	{0} of {1} settings
+التحسين	Optimisation
+شغال من الأول في إعدادات NVIDIA عندك.	Already on in your NVIDIA settings.
+المعالج بيجهّز صورة واحدة بس قدام، في اللعبة دي بس.	The processor prepares only one picture ahead, in this game only.
+فريمات أكتر بضغطة واحدة	More FPS in one click
+إعدادات في ويندوز وكارت الشاشة ولعبتك قليل اللي بيغيّرها. القديم بيتكتب الأول، وضغطة ترجّع كله.	Settings in Windows, your graphics card and your game that few people change. The old values are written down first, and one click brings them all back.
+لاب توب؟ وصّله بالكهربا وشغّل وضع الأداء من برنامج الجهاز. الوضع الهادي بياخد جزء كبير من الفريمات.	On a laptop? Plug it in and turn on the performance mode in the maker's app. The quiet mode takes a big part of your FPS.
+شغالين في الخلفية: 	Running in the background: 
+. بياخدوا من الفريمات، اقفل اللي مش محتاجه.	. They can take FPS, so close what you do not need.
+مع التسريع	With the boost
+كارت الشاشة: 	Graphics card: 
+إعدادات لعبتك بضغطة	Your game's settings in one click
+بيكتب في ملف إعدادات اللعبة نفسها، بقيم من قوايمها.	Written into the game's own settings file, with values from its own menus.
+افتح	Open
+كل إعداد لوحده	Every setting one by one
+شوف كل واحد بيعمل إيه، وشغّله أو اقفله.	See what each one does, and turn it on or off.
+اقفل البرامج التقيلة وأنا بلعب	Close heavy apps while I play
+بتفتح تاني لما تقفل اللعبة.	They open again when you close the game.
+اختار	Choose
+بيفرق معاك قد إيه؟	How much do you gain?
+أكتر فرق بيبقى في اللاب توب والأجهزة اللي راماتها قليلة. قيس بنفسك بدل ما تخمّن.	Laptops and PCs with little memory gain the most. Measure it instead of guessing.
+اختبر	Test
+قبل ما تمسح البرنامج دوس «رجّع كل حاجة» فوق، وإلا الإعدادات هتفضل على جهازك.	Before you delete this app press "Undo everything" above, or the settings stay on your PC.
+الإعدادات بضغطة شغالة مع ROB RUN بس	One-click settings work with ROB RUN only
+في أي لعبة تانية ابدأ بالظلال، وبعدها الانعكاسات ودقة الرسم: دول أكتر حاجات بتاخد فريمات.	In any other game start with shadows, then reflections and render scale: they cost the most FPS.
+قليل	Low
+متوسط	Medium
+عالي	High
+طبّق	Apply
+إعدادات ROB RUN بضغطة	ROB RUN settings in one click
+ROB RUN بضغطة واحدة	ROB RUN in one click
+بيكتب في ملف إعدادات اللعبة وهي مقفولة، بقيم من قوايمها. مع أي كارت شاشة.	Written into the game's settings file while it is closed, with values from its own menus. Works with any graphics card.
+هدف واحد: أعلى فريمات ممكنة. شكل اللعبة هيقل.	One goal: as many FPS as possible. The game will look worse.
+تنافسي	Competitive
+فريمات كتير، ولسه شايف الخصم بوضوح.	A lot of FPS, and you still see the enemy clearly.
+إعداداتي القديمة	My old settings
+محفوظة من قبل أول تغيير.	Saved before the first change.
+رجّعها	Bring back
+القيم كلها من قوايم اللعبة، بس صنّاعها ما قالوش رأيهم في كده. استخدمها على مسؤوليتك.	All values come from the game's own menus, but its makers have not said what they think of this. Use it at your own risk.
+عايز تتأكد من قوانين اللعبة؟	Want to check the game's rules?
+صفحة اللعبة	Game page
+اللي بيتغير مع أكتر فريمات	What changes with Most FPS
+اللي بيتغير مع تنافسي	What changes with Competitive
+شوف تنافسي	Show Competitive
+شوف أكتر فريمات	Show Most FPS
+العلامة ⚡ للحاجات اللي بتفرق أكتر.	⚡ marks the ones that make the biggest difference.
+Potato لكروت NVIDIA بس	Potato is for NVIDIA cards only
+مش لاقي التعريف بتاعها على الجهاز ده.	Its driver was not found on this PC.
+بطاطس على الآخر	Ultra potato
+جرافيكس البطاطس	Potato graphics
+الأرض والحيطان بتبقى سادة من غير تفاصيل، من تعريف NVIDIA وللعبة دي بس. فالخصم بيبان أسرع والكارت بيرتاح.	Floors and walls turn plain, without detail, through the NVIDIA driver and in this game only. Enemies stand out sooner and the card has less to do.
+كل لعبة ليها قوانينها، وبعضها ممكن يمنع تغيير الجرافيكس بالشكل ده. اقرا قوانين لعبتك الأول، والاستخدام على مسؤوليتك.	Every game has its own rules, and some may not allow changing the graphics like this. Read your game's rules first. You use it at your own risk.
+البرنامج ما بيلمسش اللعبة ولا ملفاتها: بيغيّر إعداد في التعريف، وقفل السويتش بيرجّعه زي ما كان.	This app does not touch the game or its files: it changes a driver setting, and turning the switch off puts it back.
+بيشتغل من المرة الجاية اللي تفتح فيها اللعبة.	It starts the next time you open the game.
+شغال مع DirectX 9 لحد 11. في DirectX 12 وVulkan مش هيفرق.	Works with DirectX 9 to 11. In DirectX 12 and Vulkan it makes no difference.
+قلّل جودة الجرافيكس من جوه اللعبة كمان عشان الشكل يكمل.	Lower the graphics inside the game too, to complete the look.
+نفس الحيطة في كل درجة	The same wall at each level
+قطعة واحدة. قطعتين أسرع في الألعاب.	One stick. Two are faster in games.
+تعريف 	Driver from 
+خيط	threads
+لحد {0} Hz	Up to {0} Hz
+تقدر على {0} Hz. غيّرها	It can do {0} Hz. Change it
+اللوحة الأم والـ BIOS	Motherboard and BIOS
+BIOS من 	BIOS from 
+من {0:0} GB	of {0:0} GB
+فاضي	free
+البرنامج بيراقب الكارت والمعالج 20 ثانية وإنت بتلعب، وبعدها يقولك تغيّر إيه.	The app watches the graphics card and the processor for 20 seconds while you play, then tells you what to change.
+قيس	Measure
+وصّل اللاب توب بالكهربا وشغّل وضع الأداء من برنامج الجهاز.	Plug the laptop in and turn on the performance mode in the maker's app.
+شاشتك شغالة على {0} Hz وتقدر على {1}.	Your screen runs at {0} Hz and can do {1}.
+عندك قطعة رامات واحدة. التانية بتفرق في الألعاب.	You have one memory stick. A second one helps in games.
+عندك كارتين شاشة. اتأكد إن اللعبة على القوي من «Boost».	You have two graphics cards. Check in "Boost" that the game uses the strong one.
+كله تمام	All good
+حاجات تبص عليها: {0}	Things to look at: {0}
+دي نصايح بس، مفيش حاجة بتتغير لوحدها.	These are only tips. Nothing changes by itself.
+إيه اللي ماسك الفريمات؟	What holds your FPS back?
+اعرف من لعبة واحدة	Find out from one game
+قطع جهازك	Your parts
+الاستخدام في آخر 60 ثانية	Use over the last 60 seconds
+فحص الجهاز	PC check
+اقفلها وأنا بلعب	Close while I play
+سرعة استجابة الماوس	Mouse report rate
+أحسن إعدادات في ROB RUN	Best settings in ROB RUN
+اللعبة تقيلة على المعالج. دي القيم اللي بتدي أكتر فريمات من إعدادات الجرافيكس، و⚡ أكترهم فرق.	This game is heavy on the processor. These are the graphics settings that give the most FPS, and ⚡ marks the strongest.
+طبّقهم بضغطة	Apply them in one click
+اختار البرامج التقيلة	Pick your heavy apps
+مفيش برامج تقيلة مفتوحة دلوقتي.	No heavy apps are open right now.
+بنطلب منها تقفل لما اللعبة تبدأ، وتفتح تاني لما تخلص. لو فيها شغل مش محفوظ هتسألك.	They are asked to close when the game starts, and open again when it ends. If something is not saved, they will ask you.
+{0:0.0} GB من الرامات	{0:0.0} GB of memory
+Discord والموسيقى وSteam وبرامج الحماية والتعريفات مش بتظهر هنا أبدًا.	Discord, music, Steam, security apps and drivers are never listed here.
+الماوس اللي بيبعت مكانه 2000 مرة أو أكتر في الثانية بيشغّل المعالج مع كل حركة، وده بياخد فريمات. الاختبار 4 ثواني.	A mouse that reports 2000 times a second or more keeps the processor busy with every move, and that costs FPS. The test takes 4 seconds.
+اختبر الماوس	Test my mouse
+تمام للألعاب.	Good for games.
+عالي. لو الفريمات بتقع وإنت بتحرّك الماوس، نزّله لـ 1000 من برنامج الماوس.	High. If your FPS drops while you move the mouse, set it to 1000 in the mouse's own app.
+العداد والقياس بياخدوا الأرقام منه، لأن البرنامج مش بيدخل جوه اللعبة.	The counter and the test get their numbers from it, because this app does not go inside the game.
+أبيض	White
+أصفر	Yellow
+وردي	Pink
+العداد جوه اللعبة	Counter in the game
+فريماتك الحقيقية في ركن اللعبة. وهو مقفول مفيش حاجة بتشتغل.	Your real FPS in a corner of the game. While it is off, nothing runs.
+أسوأ اللحظات (1%)	Worst moments (1%)
+أبطأ فريمات في آخر نص دقيقة: هنا التقطيع بيبان.	The slowest frames of the last half minute: this is where stutter shows.
+الركن	Corner
+اختار ركن لعبتك مش بتكتب فيه حاجة.	Pick a corner your game does not write in.
+من غير ما تخرج من اللعبة.	Without leaving the game.
+بيبان في Borderless وWindowed. مفيش أي حاجة بتتحط جوه اللعبة.	Shows in Borderless and Windowed. Nothing is put inside the game.
+حد الفريمات للعبة دي	FPS limit for this game
+ده من تعريف NVIDIA	This comes from the NVIDIA driver
+مش لاقيه على الجهاز ده. أغلب الألعاب فيها حد للفريمات في إعداداتها.	It was not found on this PC. Most games have an FPS limit in their own settings.
+الحد	Limit
+الحد: {0} فريم	Limit: {0} FPS
+من غير حد	No limit
+تعريف NVIDIA بيثبّت اللعبة دي على سرعة واحدة.	The NVIDIA driver holds this game at one speed.
+كام فريم؟	How many FPS?
+اختار رقم جهازك بيوصله دايمًا.	Pick a number your PC always reaches.
+{0} مناسب لشاشة {1} Hz	{0} is good for your {1} Hz screen
+أقل من سرعة الشاشة بشوية، فكل صورة بتبان.	A little under the screen's speed, so every picture is shown.
+استخدم {0}	Use {0}
+الحد مش بيزود فريمات. بيخليها ثابتة، والجهاز أبرد وأهدى.	A limit does not add FPS. It keeps them steady, and the PC cooler and quieter.
+عايز أعلى فريمات ممكنة؟ سيبه مقفول.	Want as many FPS as possible? Leave it off.
+التسريع كله	The whole boost
+حاجة هغيّرها بنفسي	Something I change myself
+من غير التغيير	Without the change
+شغّل التغيير	Turn the change on
+افتح اللعبة من الأول	Open the game again
+مع التغيير	With the change
+النتيجة	Result
+الأول، فريماتك دلوقتي	First, your FPS now
+ادخل ماتش، دوس الزرار، وارجع العب 20 ثانية.	Join a match, press the button, then go back and play for 20 seconds.
+دلوقتي شغّل التغيير	Now turn the change on
+القيم القديمة بتتحفظ الأول.	The old values are saved first.
+هيشتغل على الدرجة اللي اخترتها في تاب Potato.	It turns on at the level you picked in the Potato tab.
+غيّر اللي عايز تختبره، وبعدها كمّل.	Change what you want to test, then go on.
+غيّرته	I changed it
+شغّله	Turn it on
+اقفل اللعبة وافتحها	Close the game and open it
+فيه إعدادات بتتقري لما اللعبة تفتح بس.	Some settings are only read when the game opens.
+فتحتها من الأول	I opened it again
+اللعبة لسه هي هي، ماتقفلتش. اقفلها وافتحها تاني.	The game is still the same one, it was not closed. Close it and open it again.
+نفس المكان، تاني	Same place, once more
+ارجع لنفس المكان في اللعبة والعب 20 ثانية.	Go back to the same place in the game and play for 20 seconds.
+خلصنا	Done
+النتيجة على الجنب.	The result is on the side.
+اختبار جديد	New test
+افتح اللعبة الأول	Open the game first
+بنختبر	Testing
+نتيجتك هتبان هنا	Your result will be here
+لو التغيير ما فرقش معاك، البرنامج هيقولك كده بصراحة.	If the change made no difference, the app will say so.
+المتوسط	Average
+اللي بتشوفه معظم الوقت.	What you see most of the time.
+أبطأ فريم من كل 100: الخناقات والانفجارات.	The slowest frame of every 100: fights and explosions.
+الأسوأ خالص (0.1%)	The very worst (0.1%)
+أبطأ فريم من كل 1000.	The slowest frame of every 1000.
+الوقفات	Freezes
+الصورة وقفت كام مرة.	How many times the picture stopped.
+قل {0:0}%. رجّع القديم من زرار «رجّع كل حاجة».	{0:0}% lower. Bring the old values back with "Undo everything".
+ممطوطة	Stretched
+أقل	Lower
+الدقة العادية دلوقتي	Normal resolution right now
+مع اللعبة: 	With the game: 
+حرّك المؤشر شمال عشان تقلّلها.	Move the slider left to lower it.
+الدقة جوه اللعبة	Resolution in the game
+اللعبة هتفتح بالدقة العادية.	The game will open at the normal resolution.
+هتتغير لما اللعبة تبدأ، وترجع لما تقفل.	It changes when the game starts, and comes back when it closes.
+جرّبها 5 ثواني	Try it for 5 seconds
+بتتغير لما اللعبة تبدأ، وترجع لما تقفل.	Changes when the game starts, and comes back when it closes.
+إيه اللي بيتغير	What it changes
+كل ما الدقة تقل الكارت يرسم أقل. والدقات المربعة بتمطّ الصورة، فاللاعبين يبانوا أعرض.	At a lower resolution the card draws less. Square resolutions stretch the picture, so players look wider.
+إعدادات العرض	Display settings
+سرعة الشاشة والحجم من ويندوز.	The screen's speed and size, in Windows.
+شريط أسود على الجنبين؟	Black bars on the sides?
+من لوحة تحكم كارت الشاشة: حجم سطح المكتب ومكانه، واختار ملء الشاشة.	In your graphics card's control panel: desktop size and position, then choose full screen.
+بعد ريستارت	After a restart
+شغّلهم كلهم	Turn all on
+اللي مكتوب جنبه «محتاج إذن» ويندوز بيسألك عنه مرة. و«بعد ريستارت» بيبان لما تعيد تشغيل الجهاز. كله بيرجع.	Windows asks once for the ones marked "Needs permission". The ones marked "After a restart" show when the PC has restarted. All of it can be undone.
+نضّف 	Clean 
+سلة المحذوفات	Recycle Bin
+مش بنمسحها من هنا. بص فيها الأول وفضّيها بنفسك.	It is not emptied from here. Look inside first, then empty it yourself.
+فضّي شوية مساحة	Free up some space
+ملفات واخدة مكان وبس. اللي أقدم من يوم بس بيتمسح، واللي مفتوح بيتساب. ده مش بيزود الفريمات.	Files that only take up room. Only those older than a day are deleted, and open ones are left alone. This does not add FPS.
+اللي بيتنضّف مش بيرجع.	Cleaned files do not come back.
+كل واحد بيبطّأ فتح الجهاز وبياخد رامات. قفله بيمنعه يفتح لوحده بس، والبرنامج نفسه بيفضل موجود.	Each one slows down starting the PC and takes memory. Turning it off only stops it from opening by itself. The app stays installed.
+«لكل المستخدمين» بيتغير من إعدادات ويندوز. سيب برامج الصوت والماوس والحماية شغالة.	"For all users" ones are changed in the Windows settings. Leave the sound, mouse and security apps on.
+بتفتح مع ويندوز	Opens with Windows
+{0} تفتح	{0} opens
+إعدادك بيشتغل لما اللعبة تبدأ، وكله بيرجع لما تقفل.	Your setup starts with the game, and everything goes back when you close it.
+الإعداد اللي هيشتغل	Setup to load
+المتصفحات والمزامنة بأولوية أقل. بترجع لما تقفل اللعبة.	Browsers and sync apps get a lower priority. It goes back when you close the game.
+المدة والفريمات في سطر صغير. بيفضل على جهازك.	Time and FPS in one small line. It stays on your PC.
+فريماتك في ركن اللعبة. وهو مقفول مفيش حاجة بتشتغل.	Your FPS in a corner of the game. While it is off, nothing runs.
+آخر 7 أيام	Last 7 days
+دقيقة	minutes
+{0} ضربة · {1:0} دقيقة تصويب	{0} shots · {1:0} minutes aiming
+ألعابك هتظهر هنا بعد أول جلسة.	Your games will show here after the first session.
+مستخدم دلوقتي	in use now
+ده شغال من الأول. اقفله قبل ما تقيس، وإلا المرتين هيبقوا زي بعض.	This is already on. Turn it off before you measure, or both runs will be the same.

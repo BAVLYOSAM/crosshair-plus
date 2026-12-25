@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>logo.ico</ApplicationIcon>
+    <TieredPGO>false</TieredPGO>  <!-- no recompiling in the background while a game runs: idle use halved -->
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <AssemblyTitle>Crosshair +</AssemblyTitle>  <!-- the name Task Manager shows; the file is renamed after publishing, since the build does not take a plus -->
+    <Product>Crosshair +</Product>
+    <NoWarn>WFO0003;CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+    <Using Include="Nishan.Lang" Static="true" />
+    <Resource Include="logo.ico" />
+    <EmbeddedResource Include="en.txt" LogicalName="en.txt" />
+    <EmbeddedResource Include="scenes\*.jpg" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+# the built app: get it from Releases
+app/
+bin/
+obj/
+*.user
+.vs/
+__pycache__/
+src/logo.png

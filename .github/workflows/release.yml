@@ -1,0 +1,31 @@
+# Push a tag such as v1.0.1 and the app is built and put on the Releases page.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Build one file
+        run: |
+          dotnet publish src/Nishan.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -p:Version="${GITHUB_REF_NAME#v}" -o app
+          mv app/Nishan.exe app/Crosshair-Plus.exe
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" app/Crosshair-Plus.exe --verify-tag --title "Crosshair + ${GITHUB_REF_NAME#v}" --notes "Download **Crosshair-Plus.exe** below and open it. There is nothing to install.
+
+          If Windows shows \"Windows protected your PC\", press **More info**, then **Run anyway**: the app is not signed.
+
+          نزّل **Crosshair-Plus.exe** وافتحه على طول، من غير تسطيب. لو ويندوز حذّرك دوس **More info** وبعدها **Run anyway**."
